@@ -1,2 +1,2 @@
-- [Main](Main)
+- [Home](Home)
   - [Extra Page](Extra-Page)
